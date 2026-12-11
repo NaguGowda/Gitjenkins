@@ -1,6 +1,7 @@
 import pytest
-from patchright.sync_api import Playwright
-from playwright.sync_api import Page, expect
+# from patchright.sync_api import Playwright
+from playwright.sync_api import Page, expect, Playwright
+
 
 # browser-->context(user profile)-->page
 
