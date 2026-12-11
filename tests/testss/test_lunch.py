@@ -1,8 +1,10 @@
+import pytest
 from patchright.sync_api import Playwright
 from playwright.sync_api import Page, expect
 
 # browser-->context(user profile)-->page
 
+@pytest.mark.sanity
 def test_fileupload(playwright: Playwright):
     # chromium = playwright.chromium
     # brower = chromium.launch(headless=False)
