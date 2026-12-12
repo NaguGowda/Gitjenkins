@@ -3,7 +3,7 @@ from playwright.sync_api import Playwright
 
 @pytest.mark.sanity
 def test_context(playwright:Playwright):
-    browser = playwright.chromium.launch(headless=False)
+    browser = playwright.chromium.launch(headless=True)
     context = browser.new_context(http_credentials={"username":"admin", "password":"admin"})
     page = context.new_page()
 

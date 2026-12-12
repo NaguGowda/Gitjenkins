@@ -11,7 +11,7 @@ def test_fileupload(playwright: Playwright):
     # brower = chromium.launch(headless=False)
 
     # or
-    browser = playwright.chromium.launch(headless=False) #create browser
+    browser = playwright.chromium.launch(headless=True) #create browser
     context = browser.new_context() #create context
 
     page1 = context.new_page()
